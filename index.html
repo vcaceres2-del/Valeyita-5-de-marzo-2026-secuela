@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio / hoja de vida- Valeria Caceres Florez</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="navbar">
+        <div class="logo">Valeyita</div>
+        <ul class="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre mi</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contaco">Contacto</a></li>
+        </ul>
+        <a class="btn" href="#contacto">Contactame</a>
+    </nav>
+    
+    <!-- HERO / BANNER (imagen 1980x550 como background) -->
+     <header id="inicio" class="banner">
+        <div class="banner-texto">
+            <h1>To be cringe to be free</h1>
+            <p>No permitas que nadie te haga bajar el volumen cuando suene: "El mañana"- GORILLAZ</p>
+            <div class="cta-group">
+                <a class="btn-primario" href="#proyectos">Ver proyectos</a>
+                <a class="btn-secundario" href="sobre">Sobre mi</a>
+            </div>
+        </div>
+     </header>
+     <main>
+
+        <!-- SOBRE MI -->
+         <section id="sobre" class="container panel">
+            <h2>Perfil</h2>
+            <p>
+                Soy estudiante de Publicidad y Marketing Digital de quinto semestre en la Universidad de Investigación y Desarrollo. 
+                Me encanta el diseño y ejecutar las ideas creativas que mi mente crea; busco aplicar visuales que se asemejen a culturas y modas actuales. 
+                Me gusta aprender cosas nuevas cada día y poder ampliar mi conocimiento y creatividad.
+            </p>
+         </section>
+
+        <!-- SERVICIOS -->
+         <section id="servicios" class="container panel">
+            <h2>Mis Servicios</h2>
+            <div class="tarjetas">
+                <article class="card">
+                    <h3>Diseño Web</h3>
+                    <p>Desarrollo sitios modernos y adaptativos con HTML, CSS y buenas prácticas de accesibilidad.</p>
+        </article>
+        <article class="card">
+          <h3>Branding</h3>
+          <p>Construyo identidades visuales coherentes y memorables con guías de estilo completas.</p>
+        </article>
+        <article class="card">
+          <h3>Marketing Digital</h3>
+          <p>Estrategias visuales que potencian el alcance y la conversión en redes sociales.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML &amp; CSS</td>
+            <td>Principiante</td>
+            <td>1 año</td>
+          </tr>
+          <tr>
+            <td>Photoshop / Illustrator</td>
+            <td>Medio</td>
+            <td>3 años</td>
+          </tr>
+          <tr>
+            <td>UX/UI Design</td>
+            <td>Principiante</td>
+            <td>1 años</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    
+    <!-- PROYECTOS (EJEMPLO CON IMÁGENES Y LISTA) -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="img/Infografia definitivo_page-0001.jpg" alt="Miniatura del Proyecto 1">
+          <div class="card-content">
+            <h3>Proyecto 1 – Poster Estudio Ghilbi</h3>
+            <ol>
+              <li>Parcial universitario.</li>
+              <li>Poster creativo.</li>
+              <li>Composicion y libertad creativa.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/Infografia café con nombres.jpg" alt="Miniatura del Proyecto 2">
+          <div class="card-content">
+            <h3>Proyecto 2 – Infografia Cafe Colombiano</h3>
+            <ol>
+              <li>Parcial universitario.</li>
+              <li>Infografia Creativa.</li>
+              <li>Orden y estructura infografica.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/Tipografico_CaceresValeria_1.jpg" alt="Miniatura del Proyecto 3">
+          <div class="card-content">
+            <h3>Proyecto 3 – Tipografias</h3>
+            <ol>
+              <li>Proyecto universitario.</li>
+              <li>Poster de estructura.</li>
+              <li>Estructura, grillas y tipografias.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="#" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="#" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="#" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="#" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio de Nombre Apellido. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+     </main>
+</body>
+</html>
